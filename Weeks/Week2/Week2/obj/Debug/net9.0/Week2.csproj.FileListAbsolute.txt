@@ -1,0 +1,15 @@
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.AssemblyInfoInputs.cache
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.AssemblyInfo.cs
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.csproj.CoreCompileInputs.cache
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.sourcelink.json
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\bin\Debug\net9.0\Week2.exe
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\bin\Debug\net9.0\Week2.deps.json
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\bin\Debug\net9.0\Week2.runtimeconfig.json
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\bin\Debug\net9.0\Week2.dll
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\bin\Debug\net9.0\Week2.pdb
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.dll
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\refint\Week2.dll
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.pdb
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\Week2.genruntimeconfig.cache
+C:\Users\MSOXVY\Desktop\C#\Weeks\Week2\Week2\obj\Debug\net9.0\ref\Week2.dll
